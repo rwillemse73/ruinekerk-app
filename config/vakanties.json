@@ -23,6 +23,11 @@
       "type": "evenementen",
       "basePath": "evenement-2026"
     },
+     {
+      "id": "evenement-2027",
+      "naam": "Evenementen 2027",
+     "type": "vast",
+     },
     {
       "id": "praag",
       "naam": "Praag 2026",
