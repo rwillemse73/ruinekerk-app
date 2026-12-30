@@ -1,0 +1,294 @@
+{
+  "formatVersion": "2.0",
+  "sourceFile": "Salamanca_bijzondere_horeca",
+  "createdAt": "2026-12-30",
+  "description": "Bijzondere horecagelegenheden in Salamanca. Alle tien GPS-coördinaten zijn op 30 december 2026 door de gebruiker aangeleverd na controle in Google Maps en in deze versie overgenomen. De overige locatiegegevens en inhoud zijn behouden.",
+  "dataModel": {
+    "runtimeSource": "Per record geeft sourceInfo.runtimeSource aan waar de app de data uit laadt. Voor deze test is dit json.",
+    "narrativeOrigin": "sourceInfo.narrativeOrigin geeft aan waar de verhaaltekst oorspronkelijk vandaan kwam.",
+    "contentParagraphs": "Zichtbare tekstalinea's uit het HTML-bestand, in oorspronkelijke volgorde.",
+    "sourceInfo": "Herkomstinformatie per record om JSON-data te onderscheiden van HTML-fallback."
+  },
+  "locations": [
+    {
+      "id": "las-caballerizas",
+      "name": "Las Caballerizas",
+      "area": "Historisch centrum – omgeving Palacio de Anaya",
+      "type": "Cafetería / historische locatie",
+      "address": "Calle Tostado 3, 37008 Salamanca, Spanje",
+      "lat": 40.96130853833043,
+      "lon": -5.665057428835848,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "ma–do 08:30–22:30; vr 08:30–23:00; za–zo gesloten volgens vermelding; controleer vooraf",
+      "website": "https://www.google.com/maps/search/?api=1&query=Las+Caballerizas+Calle+Tostado+3+Salamanca",
+      "content": "las-caballerizas.html",
+      "contentParagraphs": [
+        "Cafetería in de voormalige paardenstallen van het Palacio de Anaya, bij de Faculteit Filologie van de Universiteit van Salamanca. De ruimte heeft bakstenen gewelven en een sobere historische sfeer.",
+        "Waarom bezoeken: vooral vanwege het gebouw en de ambiance. De voormalige stallen maken dit een bijzondere plek voor koffie of een drankje.",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Las+Caballerizas+Calle+Tostado+3+Salamanca",
+        "Bron over de voormalige stallen en coördinaten: https://ubicaciondesconocida.es/restaurantes/salamanca/las-caballerizas-salamanca/"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "cafe-de-lis",
+      "name": "Café de Lis",
+      "area": "Casa Lis – zuidelijk historisch centrum",
+      "type": "Café / museumcafé",
+      "address": "Casa Lis, Calle Gibraltar 14, 37008 Salamanca, Spanje",
+      "lat": 40.959706246512404,
+      "lon": -5.666769857671693,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "openingstijden volgen museum; controleer vooraf",
+      "website": "https://www.museocasalis.org/",
+      "content": "cafe-de-lis.html",
+      "contentParagraphs": [
+        "Café in het Museo Art Nouveau y Art Déco – Casa Lis. De grote glas-in-loodramen en kleurrijke architectuur maken het interieur tot de hoofdreden voor een bezoek.",
+        "Waarom bezoeken: sterke keuze voor interieur en fotografie; combineren met het museumbezoek.",
+        "Museum Casa Lis: https://www.museocasalis.org/",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Casa+Lis+Calle+Gibraltar+14+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "restaurante-oroviejo",
+      "name": "Restaurante Oroviejo",
+      "area": "Historisch centrum – San Benito",
+      "type": "Restaurant / gastrobar",
+      "address": "Plaza de San Benito 5, 37002 Salamanca, Spanje",
+      "lat": 40.9637323340091,
+      "lon": -5.666225386507542,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://www.restauranteoroviejo.es/",
+      "content": "restaurante-oroviejo.html",
+      "contentParagraphs": [
+        "Restaurant in een beschermd historisch gebouw met meer dan 300 jaar oude fundamenten. Het pand was de woning van de dichter Juan Meléndez Valdés. De ruimte heeft onder meer een bakstenen gewelfde koepel.",
+        "De keuken combineert traditionele en creatieve gerechten; er is ook een gastrobar en een houtoven voor onder meer cochinillo en lechazo.",
+        "Waarom bezoeken: geschikt voor een geplande maaltijd vanwege de combinatie van historisch pand en Castiliaanse keuken.",
+        "Restaurantwebsite: https://www.restauranteoroviejo.es/",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Restaurante+Oroviejo+Plaza+de+San+Benito+5+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "cafe-novelty",
+      "name": "Café Novelty",
+      "area": "Plaza Mayor – historisch centrum",
+      "type": "Historisch café / restaurant",
+      "address": "Plaza Mayor 2, 37002 Salamanca, Spanje",
+      "lat": 40.96556853913127,
+      "lon": -5.663611384656611,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "ma–do 08:30–00:30; vr 08:30–01:30; za 09:00–01:30; zo 09:00–00:30; controleer vooraf",
+      "website": "https://www.cafenovelty.com/",
+      "content": "cafe-novelty.html",
+      "contentParagraphs": [
+        "Geopend in 1905 en vaak genoemd als het oudste nog bestaande café van Salamanca. Het was een ontmoetingsplaats voor schrijvers, kunstenaars en politici. Miguel de Unamuno kwam er geregeld; er staat een bronzen beeld van schrijver Gonzalo Torrente Ballester.",
+        "Waarom bezoeken: historisch zeer interessant vanwege het interieur en de literaire geschiedenis. Door de ligging aan Plaza Mayor duidelijk toeristischer dan de buurtbars.",
+        "Officiële website en contact: https://www.cafenovelty.com/",
+        "Historische achtergrond: https://www.elespanol.com/castilla-y-leon/region/salamanca/20240310/cafe-unamuno-martin-gaite-torrente-ballester-novelty-salamanca/837416281_0.html",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Cafe+Novelty+Plaza+Mayor+2+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "la-fresa",
+      "name": "La Fresa – Tapas & Vinos",
+      "area": "Van Dyck – tapaswijk",
+      "type": "Familiebar / tapas en wijn",
+      "address": "Calle Van Dyck 8, 37005 Salamanca, Spanje",
+      "lat": 40.97274240765485,
+      "lon": -5.6583882153433915,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://barlafresa.com/",
+      "content": "la-fresa.html",
+      "contentParagraphs": [
+        "Familiebedrijf dat in 1983 werd opgericht door Pepe en Rosi en inmiddels door hun zonen José Ángel en Sergio wordt gerund. De zaak combineert traditionele gerechten met tapas en heeft een wijnselectie van meer dan 140 referenties.",
+        "Het huidige lokaal werd in 2019 geopend en combineert de oude traditie met een vernieuwde inrichting. Specialiteiten zijn onder meer cocido, oreja a la romana, riñones en mollejas.",
+        "Waarom bezoeken: sterk en controleerbaar familieverhaal. Van Dyck is een bekende tapasbuurt, dus niet helemaal verborgen of onbekend.",
+        "Eigen verhaal: https://barlafresa.com/conocenos/",
+        "Adres en contact: https://barlafresa.com/contacto/",
+        "Menukaart: https://barlafresa.com/carta/",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=La+Fresa+Van+Dyck+8+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "bar-santi",
+      "name": "Bar Santi",
+      "area": "Van Dyck – tapaswijk",
+      "type": "Traditionele buurtbar",
+      "address": "Calle Fernando de Rojas 12, 37005 Salamanca, Spanje",
+      "lat": 40.972914910837694,
+      "lon": -5.660974944179238,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://www.google.com/maps/search/?api=1&query=Bar+Santi+Calle+Fernando+de+Rojas+12+Salamanca",
+      "content": "bar-santi.html",
+      "contentParagraphs": [
+        "Traditionele tapasbar in de wijk Van Dyck. Bar Santi opende volgens lokale horecagids in 1967 en is nog steeds in handen van de tweede generatie van de familie.",
+        "Specialiteiten zijn onder meer rejos de calamar, jeta frita of asada en montaditos met iberische ham. Op zaterdag is er paella en op zondag chanfaina volgens de lokale horecagids.",
+        "Waarom bezoeken: een goed voorbeeld van een klassiek familiecafé met een aantoonbare geschiedenis.",
+        "Lokale horecagids: https://www.hosteleriasalamanca.es/guia-restaurantes/bar-santi",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Bar+Santi+Calle+Fernando+de+Rojas+12+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "gran-tasca-manzano",
+      "name": "Gran Tasca Bar Manzano",
+      "area": "Barrio del Oeste",
+      "type": "Buurt-tasca / tapasbar",
+      "address": "Calle Profesor Sáez 14, 37007 Salamanca, Spanje",
+      "lat": 40.96971781233654,
+      "lon": -5.666794355820763,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://www.google.com/maps/search/?api=1&query=Gran+Tasca+Bar+Manzano+Calle+Profesor+Saez+14+Salamanca",
+      "content": "gran-tasca-manzano.html",
+      "contentParagraphs": [
+        "Informele buurt-tasca met een lange bar vol pinchos en tapas. Bekend om de ruime keuze aan huisgemaakte hapjes, wijn, bier en vermout.",
+        "Waarom bezoeken: goede combinatie met de streetartwandeling door Barrio del Oeste; eerder een levendige lokale bar dan een historisch interieuradres.",
+        "Profiel en bezoekersinformatie: https://www.tripadvisor.es/Restaurant_Review-g187493-d9785773-Reviews-Gran_Tasca_Bar_Manzano-Salamanca_Province_of_Salamanca_Castile_and_Leon.html",
+        "Lokale horecagids: https://www.hosteleriasalamanca.es/guia-restaurantes/gran-tasca-bar-manzano",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Gran+Tasca+Bar+Manzano+Calle+Profesor+Saez+14+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "bar-roda",
+      "name": "Bar Roda",
+      "area": "Avenida de Villamayor",
+      "type": "Traditionele tapasbar",
+      "address": "Avenida de Villamayor 86, 37007 Salamanca, Spanje",
+      "lat": 40.97293101280851,
+      "lon": -5.671103486507541,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://www.hosteleriasalamanca.es/guia-restaurantes/bar-roda",
+      "content": "bar-roda.html",
+      "contentParagraphs": [
+        "Traditionele bar die bekendstaat om huisgemaakte pinchos en raciones. De specialiteit is jeta; volgens een lokale horecagids bereidt de zaak hiervan grote hoeveelheden. Ook callos, empanadillas, torreznos en croquetas staan op de bar.",
+        "Waarom bezoeken: vooral interessant om een heel lokale tapasbar en regionale barhapjes te ervaren.",
+        "Lokale horecagids: https://www.hosteleriasalamanca.es/guia-restaurantes/bar-roda",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Bar+Roda+Avenida+de+Villamayor+86+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "rio-de-la-plata",
+      "name": "Río de la Plata",
+      "area": "Plaza del Peso – historisch centrum",
+      "type": "Historisch familierestaurant / Castiliaanse keuken",
+      "address": "Plaza del Peso 1, 37001 Salamanca, Spanje",
+      "lat": 40.96403962368162,
+      "lon": -5.663879386507541,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://www.restauranteriodelaplata.es/",
+      "content": "rio-de-la-plata.html",
+      "contentParagraphs": [
+        "Traditioneel restaurant dat sinds 1958 bestaat. Inmiddels wordt het door de derde generatie van de familie gerund. De stijl is klassiek en huiselijk, met Castiliaanse gerechten en recepten die van generatie op generatie zijn doorgegeven.",
+        "Waarom bezoeken: sterke kandidaat voor een historische lunch of diner; de geschiedenis en familiecontinuïteit zijn goed gedocumenteerd.",
+        "Restaurant en familiegeschiedenis: https://www.restauranteriodelaplata.es/",
+        "Contact en adres: https://www.restauranteriodelaplata.es/contacto/",
+        "Lokale achtergrond: https://www.guiarepsol.com/es/fichas/restaurante/rio-de-la-plata-16088/",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Restaurante+Rio+de+la+Plata+Plaza+del+Peso+1+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    },
+    {
+      "id": "restaurante-valencia",
+      "name": "Restaurante Valencia",
+      "area": "Historisch centrum – Calle Concejo",
+      "type": "Familierestaurant / Castiliaanse keuken",
+      "address": "Calle Concejo 15, 37002 Salamanca, Spanje",
+      "lat": 40.966534626784714,
+      "lon": -5.664338886507542,
+      "gpsStatus": "geverifieerd_door_gebruiker",
+      "google": "niet opnieuw vastgesteld",
+      "openingHours": "",
+      "website": "https://www.restaurantevalencia.com/",
+      "content": "restaurante-valencia.html",
+      "contentParagraphs": [
+        "Klassiek restaurant in Salamanca dat volgens lokale restaurantgidsen sinds 1958 bestaat en bekendstaat om traditionele Castiliaanse gerechten. De eerdere verkenning beschrijft het als familiebedrijf dat inmiddels door de derde generatie wordt gerund; dat familieverhaal is nog niet onafhankelijk bevestigd.",
+        "Waarom bezoeken: voorlopig een reservelocatie vanwege het lange verleden en de traditionele keuken. Controleer vooraf of de zaak nog op dit adres actief is.",
+        "Lokale restaurantinformatie: https://listae.me/informacion-restaurante/valencia/",
+        "Google Maps: https://www.google.com/maps/search/?api=1&query=Restaurante+Valencia+Calle+Concejo+15+Salamanca"
+      ],
+      "sourceInfo": {
+        "runtimeSource": "json",
+        "migrationStatus": "created-from-research-and-user-text",
+        "originalHtmlFile": null,
+        "narrativeOrigin": "user-provided text, lightly normalized",
+        "metadataOrigin": "user-provided addresses; map coordinates from listed sources or address-level estimate"
+      }
+    }
+  ],
+  "generatedAt": "2026-12-30T12:30:00+01:00"
+}
