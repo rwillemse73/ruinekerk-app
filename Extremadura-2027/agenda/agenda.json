@@ -1,0 +1,89 @@
+{
+  "formatVersion": 1,
+  "sourceFile": "salamanca_via_verde_de_la_plata.json",
+  "createdAt": "2026-12-30",
+  "description": "Twee afzonderlijke activiteiten rond Salamanca: de Vía Verde de la Plata (fietsen) en Las Quilamas / La Honfría (wandelen).",
+  "events": [
+    {
+      "id": "salamanca-via-verde-de-la-plata",
+      "name": "Vía Verde de la Plata – fietsen van Salamanca naar Alba de Tormes",
+      "date": "",
+      "location": "Bikecicletas Salamanca, Av. de los Comuneros 9, 37003 Salamanca, Spanje",
+      "lat": 40.9637,
+      "lon": -5.6598,
+      "type": "fietsen",
+      "organizer": "Eigen fietstocht; fietsverhuur via Bikecicletas Salamanca",
+      "description": "Recreatieve fietstocht over een voormalige spoorlijn tussen Carbajosa de la Sagrada en Alba de Tormes. Circa 20,2 km enkele reis en 40,4 km retour. Overwegend gemakkelijke route over aangestampte aarde, door graanvelden, weilanden, rivieroevers en dehesa-landschap. Onderweg liggen onder meer Arapiles en Terradillos. Plan voor Alba de Tormes tijd in voor een lunch en bezoek aan het historische centrum. Regel vooraf vervoer terug of fiets dezelfde route terug. De pin markeert de fietsverhuur, niet het beginpunt van het fietspad.\n\nMEER INFORMATIE EN ROUTES:\nBikecicletas Salamanca – fietsverhuur: https://alquilerbicisalamanca.com/\nBikecicletas – informatie over de Vía Verde en verhuur: https://alquilerbicisalamanca.com/ruta-via-verde-salamanca-alba-de-tormes.php\nWikiloc – Camino Natural Vía Verde de la Plata: https://es.wikiloc.com/rutas-cicloturismo/v-v-ruta-de-la-plata-salamanca-alba-de-tormes-187530878\nSalamanca Emoción – officiële routebeschrijving: https://turismo.lasalina.es/es/que-hacer/actividades-en-la-naturaleza/cicloturismo/verde-carbajosa-de-la-sagrada-alba-de-tormes\nKomoot – rondrit via de Ruta de la Plata: https://www.komoot.com/nl-nl/smarttour/e1042277877/alba-de-tormes-von-salamanca-rundweg-ueber-die-gruenweg-ruta-de-la-plata\nVifepla – route-informatie: https://www.vifepla.com/itinerario/",
+      "links": [
+        {
+          "label": "Bikecicletas Salamanca – fietsverhuur",
+          "url": "https://alquilerbicisalamanca.com/"
+        },
+        {
+          "label": "Bikecicletas – informatie over de Vía Verde en verhuur",
+          "url": "https://alquilerbicisalamanca.com/ruta-via-verde-salamanca-alba-de-tormes.php"
+        },
+        {
+          "label": "Wikiloc – Camino Natural Vía Verde de la Plata",
+          "url": "https://es.wikiloc.com/rutas-cicloturismo/v-v-ruta-de-la-plata-salamanca-alba-de-tormes-187530878"
+        },
+        {
+          "label": "Salamanca Emoción – officiële routebeschrijving",
+          "url": "https://turismo.lasalina.es/es/que-hacer/actividades-en-la-naturaleza/cicloturismo/verde-carbajosa-de-la-sagrada-alba-de-tormes"
+        },
+        {
+          "label": "Komoot – rondrit via de Ruta de la Plata",
+          "url": "https://www.komoot.com/nl-nl/smarttour/e1042277877/alba-de-tormes-von-salamanca-rundweg-ueber-die-gruenweg-ruta-de-la-plata"
+        },
+        {
+          "label": "Vifepla – route-informatie",
+          "url": "https://www.vifepla.com/itinerario/"
+        }
+      ],
+      "contact": {
+        "name": "Bikecicletas Salamanca",
+        "address": "Av. de los Comuneros 9, 37003 Salamanca, Spanje",
+        "phone": "+34 923 216 940",
+        "website": "https://alquilerbicisalamanca.com/"
+      },
+      "route": {
+        "start": "Carbajosa de la Sagrada",
+        "finish": "Alba de Tormes",
+        "distance_one_way_km": 20.2,
+        "distance_return_km": 40.4,
+        "difficulty": "gemakkelijk",
+        "surface": "aangestampte aarde"
+      }
+    },
+    {
+      "id": "salamanca-las-quilamas-la-honfria",
+      "name": "Las Quilamas en La Honfría – wandelen bij Linares de Riofrío",
+      "date": "",
+      "location": "Centrum Linares de Riofrío, 37607 Salamanca, Spanje",
+      "lat": 40.5813095,
+      "lon": -5.9561823,
+      "type": "wandelen",
+      "organizer": "Eigen wandeltocht",
+      "description": "Wandelgebied Las Quilamas en La Honfría, ten zuiden van Salamanca bij Linares de Riofrío en Navarredonda de la Rinconada (37607, Salamanca, Spanje).\n\nEen wat minder bekend natuurgebied, interessant voor wie graag door bossen wandelt. De belangrijkste plek is La Honfría: een bos met oude kastanjebomen, hulst, hazelaars, wilde kersenbomen en eiken. Vooral in het voorjaar en de herfst is dit een mooi wandelgebied. Het landschap is kleinschaliger dan bij de Arribes of de Sierra de Francia. Je vindt er beschutte bospaden en minder spectaculaire vergezichten.\n\nMOOISTE WANDELING\nLa Honfría Recreatiegebied – rondje vanuit Linares de Riofrío.\nMoeilijkheid: gemiddeld; goede conditie vereist. De paden zijn makkelijk begaanbaar. Het startpunt ligt naast een parkeerterrein.\nDuur: circa 3 uur en 44 minuten.\nAfstand: 12,9 km.\nHoogteverschil: circa 340 meter.\n\nROUTE-INFORMATIE EN GPS\nKomoot – La Honfría Recreatiegebied rondje vanuit Linares de Riofrío: https://www.komoot.com/nl-nl/discover/Linares_de_Riofr%C3%ADo/@40.5813095,-5.9561823/tours?sport=hike&map=true&focusedTour=38149799&max_duration=14400&max_distance=5000&route_type=loop&pageNumber=1\nKomoot – wandelroutes rond Linares de Riofrío: https://www.komoot.com/nl-nl/discover/Linares_de_Riofr%C3%ADo/@40.5813095,-5.9561823/tours?sport=hike&map=true&focusedTour=38149799&max_distance=5000&pageNumber=1",
+      "links": [
+        {
+          "label": "Komoot – La Honfría Recreatiegebied rondje vanuit Linares de Riofrío",
+          "url": "https://www.komoot.com/nl-nl/discover/Linares_de_Riofr%C3%ADo/@40.5813095,-5.9561823/tours?sport=hike&map=true&focusedTour=38149799&max_duration=14400&max_distance=5000&route_type=loop&pageNumber=1"
+        },
+        {
+          "label": "Komoot – wandelroutes rond Linares de Riofrío",
+          "url": "https://www.komoot.com/nl-nl/discover/Linares_de_Riofr%C3%ADo/@40.5813095,-5.9561823/tours?sport=hike&map=true&focusedTour=38149799&max_distance=5000&pageNumber=1"
+        }
+      ],
+      "route": {
+        "name": "La Honfría Recreatiegebied – rondje vanuit Linares de Riofrío",
+        "start": "Parkeerterrein bij het recreatiegebied La Honfría, Linares de Riofrío",
+        "distance_km": 12.9,
+        "duration": "03:44",
+        "elevation_gain_m": 340,
+        "difficulty": "gemiddeld; goede conditie vereist",
+        "surface": "makkelijk begaanbare paden"
+      }
+    }
+  ]
+}
