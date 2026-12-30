@@ -1,0 +1,577 @@
+{
+  "version": "1.5",
+  "formatVersion": "1.5",
+  "sourceFile": "Salamanca locaties JSON",
+  "createdAt": "2026-12-30T09:30:00+01:00",
+  "description": "Drie uitgebreide fotolocaties in Salamanca, overgenomen uit de aangeleverde inventarisatie. Coördinaten toegevoegd; tekstinhoud en details behouden.",
+  "locations": [
+    {
+      "id": "salamanca-01-plaza-mayor",
+      "name": "Plaza Mayor",
+      "type": "locaties",
+      "address": "Plaza Mayor, 37002 Salamanca, Spanje",
+      "lat": 40.965,
+      "lon": -5.6641,
+      "latitude": 40.965,
+      "longitude": -5.6641,
+      "gps_status": "coördinaten gecontroleerd via openbare kaart-/toeristische bronnen",
+      "contentSections": [
+        {
+          "heading": "Beschrijving",
+          "paragraphs": [
+            "Het beroemdste plein van Salamanca. Barokke gevels van goudkleurige zandsteen, arcades en medaillons vormen een indrukwekkend symmetrisch geheel. Fotografeer in het vroege ochtendlicht en ’s avonds wanneer de verlichting aangaat",
+            "Detail info",
+            "De Plaza Mayor is gebouwd tussen 1729 en 1755. De architecten Alberto de Churriguera en later Andrés García de Quiñones ontwierpen een vrijwel gesloten plein met vier gevelwanden, 88 bogen en drie verdiepingen.",
+            "Het bijzondere is dat de gevels niet allemaal hetzelfde zijn. Iedere zijde heeft eigen herkenningspunten en een eigen verzameling gebeeldhouwde portretten. Hieronder volgt een rondgang langs de vier zijden, met concrete zaken waarop je kunt letten."
+          ]
+        },
+        {
+          "heading": "1. Noordzijde – Ayuntamiento (stadhuis)",
+          "paragraphs": [
+            "Dit is de meest opvallende gevel van het plein. Het stadhuis is ontworpen door Andrés García de Quiñones.",
+            "Wat zie je concreet?",
+            "De vijf grote bogen beneden: deze vormen de toegang tot de overdekte galerij. De middelste ligt ongeveer op de as van het plein.",
+            "De balkons: boven de bogen bevinden zich twee verdiepingen met balkons. De stenen balustrades en omlijstingen zijn rijker versierd dan bij de overige gevels.",
+            "De centrale gevelpartij: boven het middelste gedeelte is de gevel nadrukkelijker gedecoreerd, met gebeeldhouwde omlijstingen en ornamenten.",
+            "De klokkentoren (espadaña): boven op het gebouw staat een opvallende stenen klokkenwand met drie klokken.",
+            "Vier allegorische beelden: bovenaan staan personificaties van Industrie, Landbouw, Muziek en Poëzie.",
+            "Vijf vlaggen: deze hangen boven de balkons en benadrukken de officiële functie van het gebouw.",
+            "Een aardig detail: de klokkengevel werd pas in 1852 toegevoegd."
+          ]
+        },
+        {
+          "heading": "2. Oostzijde – Pabellón Real (Koninklijk paviljoen)",
+          "paragraphs": [
+            "Deze zijde is vooral interessant vanwege de koninklijke portretten in de stenen medaillons.",
+            "Waar moet je op letten?",
+            "De koninklijke wapenschilden: boven het centrale gedeelte zie je het wapen van koning Filips V.",
+            "Het portret van Ferdinand III: de afbeelding van Ferdinand III de Heilige is eveneens op deze gevel aangebracht.",
+            "De koninklijke medaillons: tussen de bogen bevinden zich ronde stenen portretten van Spaanse vorsten. Ze zijn in reliëf uitgehouwen en hebben decoratieve omlijstingen.",
+            "Arco de San Fernando: dit is de belangrijke doorgang in deze gevel.",
+            "De leistenen gedenkplaat: hierop staat een inscriptie die herinnert aan het begin van de bouw.",
+            "Een bijzonder bouwkundig detail: deze gevel heeft ook een praktische functie. De oostzijde moest een aanzienlijk hoogteverschil in het terrein opvangen. Het gebouw fungeert daardoor gedeeltelijk als keermuur.",
+            "De bouw van dit paviljoen begon in 1729 en was in 1733 klaar."
+          ]
+        },
+        {
+          "heading": "3. Zuidzijde – Pabellón de San Martín",
+          "paragraphs": [
+            "Deze gevel wordt ook wel het militaire paviljoen genoemd. De medaillons zijn hier gewijd aan militairen, ontdekkingsreizigers en veroveraars.",
+            "Concreet herkenbare portretten:",
+            "Christoffel Columbus: de ontdekkingsreiziger die in 1492 Amerika bereikte.",
+            "Hernán Cortés: de Spaanse veroveraar van het Azteekse rijk.",
+            "Francisco Pizarro: de veroveraar van het Incarijk.",
+            "Gonzalo Fernández de Córdoba: een belangrijke Spaanse legeraanvoerder.",
+            "Fernando Álvarez de Toledo: de hertog van Alva, een invloedrijke Spaanse militaire bevelhebber.",
+            "Let ook op de bouwkundige details:",
+            "Drie verdiepingen met doorlopende balkons.",
+            "Halfronde bogen op de begane grond.",
+            "De gebeeldhouwde medaillons tussen de bogen.",
+            "De licht afwijkende symmetrie van de gevel.",
+            "Die afwijkende symmetrie is geen ontwerpfout: de architecten moesten rekening houden met het verloop van oudere middeleeuwse straten.",
+            "De bouw begon in 1732 en was grotendeels voltooid in 1735."
+          ]
+        },
+        {
+          "heading": "4. Westzijde – Pabellón de Petrineros",
+          "paragraphs": [
+            "Deze zijde is interessant vanwege de portretten van schrijvers, geleerden en andere culturele persoonlijkheden.",
+            "Zoek naar de volgende personen:",
+            "Miguel de Unamuno (1864–1936): schrijver, filosoof en voormalig rector van de Universiteit van Salamanca.",
+            "Miguel de Cervantes (1547–1616): schrijver van Don Quichot.",
+            "Fray Luis de León (ca. 1527–1591): dichter, theoloog en hoogleraar aan de Universiteit van Salamanca.",
+            "Teresa de Jesús (1515–1582): schrijfster en hervormster van de karmelietenorde.",
+            "Antonio de Nebrija (1444–1522): humanist en auteur van de eerste gedrukte grammatica van het Castiliaans.",
+            "Francisco de Vitoria (ca. 1483–1546): dominicaans theoloog en hoogleraar, bekend om zijn ideeën over internationaal recht.",
+            "Ook bijzonder is het medaillon van Alfonso IX van León, dat in 2023 werd toegevoegd.",
+            "Kijk vooral naar de gezichten: het zijn geen vlakke decoraties, maar gebeeldhouwde portretten met herkenbare hoofdvormen, kapsels en kleding."
+          ]
+        },
+        {
+          "heading": "5. De galerijen en de 88 bogen – overal op het plein",
+          "paragraphs": [
+            "Dit zijn details die je bij een rondgang langs alle vier de zijden kunt bekijken.",
+            "De steen komt uit Villamayor, een plaats vlak bij Salamanca. Afhankelijk van het zonlicht varieert de kleur van lichtgeel tot warm goud.",
+            "88 halfronde bogen: De open galerijen op de begane grond.",
+            "Toscaanse zuilen en pijlers: De stenen constructies die de bogen dragen.",
+            "Medaillons: Ronde portretten in de ruimte tussen de bogen.",
+            "IJzeren balkons: Vooral op de eerste en tweede verdieping.",
+            "Stenen balustrades: Horizontale afscheidingen bij verschillende vensters.",
+            "Villamayor-steen: De goudgele zandsteen waaruit de gevels zijn opgetrokken."
+          ]
+        },
+        {
+          "heading": "6. Bijzonderheden uit de geschiedenis van het plein",
+          "paragraphs": [
+            "De Mariseca: op 25 juli wordt boven op het stadhuis een mast met een stierenfiguur en de Spaanse vlag geplaatst. Dit verwijst naar de traditionele stierengevechten tijdens de stadsfeesten.",
+            "Stierenarena: tot in de jaren 1830 werd het plein daadwerkelijk gebruikt voor stierengevechten.",
+            "Tuinen verdwenen: het plein was ooit voorzien van groen en tuinaanleg. In 1954 werden de tuinen verwijderd en werd het plein bestraat met graniet.",
+            "De medaillons: het oorspronkelijke plan voorzag in een thematische verdeling over de vier gevels. Door onderbrekingen in de bouw en latere aanvullingen is dat niet helemaal volgens het oorspronkelijke ontwerp uitgevoerd."
+          ]
+        },
+        {
+          "heading": "Mijn voorstel: zo bekijk je het plein",
+          "paragraphs": [
+            "Ik zou ongeveer 45 minuten uittrekken voor een rondgang.",
+            "Begin bij het stadhuis aan de noordzijde. Bekijk de klokkengevel en de vier beelden.",
+            "Loop rechtsom naar het Koninklijk Paviljoen. Zoek de koninklijke wapens en portretten.",
+            "Neem de zuidzijde rustig door en zoek de portretten van Columbus, Cortés en Pizarro.",
+            "Eindig aan de westzijde bij de portretten van Cervantes, Unamuno en Fray Luis de León.",
+            "Loop daarna onder de galerijen door en bekijk de medaillons en de stenen constructies van dichtbij.",
+            "Praktische tip: neem vooral de tijd voor de medaillons. Die zijn een soort openluchtportrettengalerij van de Spaanse geschiedenis. Je kunt er historische personen herkennen die je later in Salamanca ook op andere monumenten tegenkomt.",
+            "Meer informatie",
+            "Officiële informatie is te vinden via de toeristische dienst van Salamanca en de informatie over het Ayuntamiento (stadhuis)."
+          ]
+        }
+      ],
+      "contentParagraphs": [
+        "Het beroemdste plein van Salamanca. Barokke gevels van goudkleurige zandsteen, arcades en medaillons vormen een indrukwekkend symmetrisch geheel. Fotografeer in het vroege ochtendlicht en ’s avonds wanneer de verlichting aangaat",
+        "Detail info",
+        "De Plaza Mayor is gebouwd tussen 1729 en 1755. De architecten Alberto de Churriguera en later Andrés García de Quiñones ontwierpen een vrijwel gesloten plein met vier gevelwanden, 88 bogen en drie verdiepingen.",
+        "Het bijzondere is dat de gevels niet allemaal hetzelfde zijn. Iedere zijde heeft eigen herkenningspunten en een eigen verzameling gebeeldhouwde portretten. Hieronder volgt een rondgang langs de vier zijden, met concrete zaken waarop je kunt letten.",
+        "Dit is de meest opvallende gevel van het plein. Het stadhuis is ontworpen door Andrés García de Quiñones.",
+        "Wat zie je concreet?",
+        "De vijf grote bogen beneden: deze vormen de toegang tot de overdekte galerij. De middelste ligt ongeveer op de as van het plein.",
+        "De balkons: boven de bogen bevinden zich twee verdiepingen met balkons. De stenen balustrades en omlijstingen zijn rijker versierd dan bij de overige gevels.",
+        "De centrale gevelpartij: boven het middelste gedeelte is de gevel nadrukkelijker gedecoreerd, met gebeeldhouwde omlijstingen en ornamenten.",
+        "De klokkentoren (espadaña): boven op het gebouw staat een opvallende stenen klokkenwand met drie klokken.",
+        "Vier allegorische beelden: bovenaan staan personificaties van Industrie, Landbouw, Muziek en Poëzie.",
+        "Vijf vlaggen: deze hangen boven de balkons en benadrukken de officiële functie van het gebouw.",
+        "Een aardig detail: de klokkengevel werd pas in 1852 toegevoegd.",
+        "Deze zijde is vooral interessant vanwege de koninklijke portretten in de stenen medaillons.",
+        "Waar moet je op letten?",
+        "De koninklijke wapenschilden: boven het centrale gedeelte zie je het wapen van koning Filips V.",
+        "Het portret van Ferdinand III: de afbeelding van Ferdinand III de Heilige is eveneens op deze gevel aangebracht.",
+        "De koninklijke medaillons: tussen de bogen bevinden zich ronde stenen portretten van Spaanse vorsten. Ze zijn in reliëf uitgehouwen en hebben decoratieve omlijstingen.",
+        "Arco de San Fernando: dit is de belangrijke doorgang in deze gevel.",
+        "De leistenen gedenkplaat: hierop staat een inscriptie die herinnert aan het begin van de bouw.",
+        "Een bijzonder bouwkundig detail: deze gevel heeft ook een praktische functie. De oostzijde moest een aanzienlijk hoogteverschil in het terrein opvangen. Het gebouw fungeert daardoor gedeeltelijk als keermuur.",
+        "De bouw van dit paviljoen begon in 1729 en was in 1733 klaar.",
+        "Deze gevel wordt ook wel het militaire paviljoen genoemd. De medaillons zijn hier gewijd aan militairen, ontdekkingsreizigers en veroveraars.",
+        "Concreet herkenbare portretten:",
+        "Christoffel Columbus: de ontdekkingsreiziger die in 1492 Amerika bereikte.",
+        "Hernán Cortés: de Spaanse veroveraar van het Azteekse rijk.",
+        "Francisco Pizarro: de veroveraar van het Incarijk.",
+        "Gonzalo Fernández de Córdoba: een belangrijke Spaanse legeraanvoerder.",
+        "Fernando Álvarez de Toledo: de hertog van Alva, een invloedrijke Spaanse militaire bevelhebber.",
+        "Let ook op de bouwkundige details:",
+        "Drie verdiepingen met doorlopende balkons.",
+        "Halfronde bogen op de begane grond.",
+        "De gebeeldhouwde medaillons tussen de bogen.",
+        "De licht afwijkende symmetrie van de gevel.",
+        "Die afwijkende symmetrie is geen ontwerpfout: de architecten moesten rekening houden met het verloop van oudere middeleeuwse straten.",
+        "De bouw begon in 1732 en was grotendeels voltooid in 1735.",
+        "Deze zijde is interessant vanwege de portretten van schrijvers, geleerden en andere culturele persoonlijkheden.",
+        "Zoek naar de volgende personen:",
+        "Miguel de Unamuno (1864–1936): schrijver, filosoof en voormalig rector van de Universiteit van Salamanca.",
+        "Miguel de Cervantes (1547–1616): schrijver van Don Quichot.",
+        "Fray Luis de León (ca. 1527–1591): dichter, theoloog en hoogleraar aan de Universiteit van Salamanca.",
+        "Teresa de Jesús (1515–1582): schrijfster en hervormster van de karmelietenorde.",
+        "Antonio de Nebrija (1444–1522): humanist en auteur van de eerste gedrukte grammatica van het Castiliaans.",
+        "Francisco de Vitoria (ca. 1483–1546): dominicaans theoloog en hoogleraar, bekend om zijn ideeën over internationaal recht.",
+        "Ook bijzonder is het medaillon van Alfonso IX van León, dat in 2023 werd toegevoegd.",
+        "Kijk vooral naar de gezichten: het zijn geen vlakke decoraties, maar gebeeldhouwde portretten met herkenbare hoofdvormen, kapsels en kleding.",
+        "Dit zijn details die je bij een rondgang langs alle vier de zijden kunt bekijken.",
+        "De steen komt uit Villamayor, een plaats vlak bij Salamanca. Afhankelijk van het zonlicht varieert de kleur van lichtgeel tot warm goud.",
+        "88 halfronde bogen: De open galerijen op de begane grond.",
+        "Toscaanse zuilen en pijlers: De stenen constructies die de bogen dragen.",
+        "Medaillons: Ronde portretten in de ruimte tussen de bogen.",
+        "IJzeren balkons: Vooral op de eerste en tweede verdieping.",
+        "Stenen balustrades: Horizontale afscheidingen bij verschillende vensters.",
+        "Villamayor-steen: De goudgele zandsteen waaruit de gevels zijn opgetrokken.",
+        "De Mariseca: op 25 juli wordt boven op het stadhuis een mast met een stierenfiguur en de Spaanse vlag geplaatst. Dit verwijst naar de traditionele stierengevechten tijdens de stadsfeesten.",
+        "Stierenarena: tot in de jaren 1830 werd het plein daadwerkelijk gebruikt voor stierengevechten.",
+        "Tuinen verdwenen: het plein was ooit voorzien van groen en tuinaanleg. In 1954 werden de tuinen verwijderd en werd het plein bestraat met graniet.",
+        "De medaillons: het oorspronkelijke plan voorzag in een thematische verdeling over de vier gevels. Door onderbrekingen in de bouw en latere aanvullingen is dat niet helemaal volgens het oorspronkelijke ontwerp uitgevoerd.",
+        "Ik zou ongeveer 45 minuten uittrekken voor een rondgang.",
+        "Begin bij het stadhuis aan de noordzijde. Bekijk de klokkengevel en de vier beelden.",
+        "Loop rechtsom naar het Koninklijk Paviljoen. Zoek de koninklijke wapens en portretten.",
+        "Neem de zuidzijde rustig door en zoek de portretten van Columbus, Cortés en Pizarro.",
+        "Eindig aan de westzijde bij de portretten van Cervantes, Unamuno en Fray Luis de León.",
+        "Loop daarna onder de galerijen door en bekijk de medaillons en de stenen constructies van dichtbij.",
+        "Praktische tip: neem vooral de tijd voor de medaillons. Die zijn een soort openluchtportrettengalerij van de Spaanse geschiedenis. Je kunt er historische personen herkennen die je later in Salamanca ook op andere monumenten tegenkomt.",
+        "Meer informatie",
+        "Officiële informatie is te vinden via de toeristische dienst van Salamanca en de informatie over het Ayuntamiento (stadhuis)."
+      ],
+      "description": "Het beroemdste plein van Salamanca. Barokke gevels van goudkleurige zandsteen, arcades en medaillons vormen een indrukwekkend symmetrisch geheel. Fotografeer in het vroege ochtendlicht en ’s avonds wanneer de verlichting aangaat",
+      "contentSource": "json"
+    },
+    {
+      "id": "salamanca-02-casa-de-las-conchas",
+      "name": "Casa de las Conchas",
+      "type": "locaties",
+      "address": "Calle de la Compañía 2, 37002 Salamanca, Spanje",
+      "lat": 40.962931,
+      "lon": -5.665814,
+      "latitude": 40.962931,
+      "longitude": -5.665814,
+      "gps_status": "coördinaten gecontroleerd via openbare kaart-/toeristische bronnen",
+      "contentSections": [
+        {
+          "heading": "Beschrijving",
+          "paragraphs": [
+            "Laatgotisch stadspaleis met honderden schelpen op de gevel. Interessant voor gevelstructuur, ramen, wapenschilden en smeedijzeren details.",
+            "De Casa de las Conchas (Huis van de Schelpen) is een stadspaleis uit het einde van de 15e eeuw. De bouw begon rond 1493 in opdracht van Rodrigo Maldonado de Talavera. Zijn zoon Arias Maldonado voltooide het gebouw, vermoedelijk rond 1517.",
+            "Het gebouw is tegenwoordig een openbare bibliotheek. De voorgevel is vooral bekend vanwege de ruim 300 gebeeldhouwde Sint-Jakobsschelpen. Maar er zijn veel meer concrete details te ontdekken."
+          ]
+        },
+        {
+          "heading": "1. De voorgevel – de ruim 300 stenen schelpen",
+          "paragraphs": [
+            "Het meest opvallende onderdeel is de gevel van goudgele Villamayor-zandsteen.",
+            "Waar moet je precies naar kijken?",
+            "De schelpen: ongeveer 300 stenen schelpen zijn op de gevel bevestigd. Ze zijn niet willekeurig verdeeld, maar liggen in diagonale rijen, waardoor een ruitvormig patroon ontstaat.",
+            "De vorm: iedere schelp heeft een bolle buitenkant met duidelijk zichtbare ribben die vanuit één punt naar de buitenrand lopen.",
+            "De plaatsing: de schelpen steken iets uit de gevel. Daardoor ontstaan kleine schaduwen die bij laagstaande zon goed zichtbaar zijn.",
+            "De familiewapens: tussen de schelpen en rondom de vensters zijn verschillende stenen wapenschilden aangebracht.",
+            "De bovenste gevel: let op de relatief sobere bovenrand. De oorspronkelijke torens zijn in de loop der tijd grotendeels verdwenen of verlaagd.",
+            "De schelpen verwijzen naar de familie Pimentel, waartoe Juana Pimentel behoorde, de echtgenote van Arias Maldonado. De schelp was een belangrijk onderdeel van hun familiewapen."
+          ]
+        },
+        {
+          "heading": "2. De hoofdingang – een rijk versierde stenen omlijsting",
+          "paragraphs": [
+            "De hoofdingang bevindt zich niet precies in het midden van de gevel. De stenen omlijsting bevat verschillende afzonderlijke beeldhouwwerken.",
+            "De latei boven de deur: deze horizontale stenen balk is versierd met twee gebeeldhouwde dolfijnen.",
+            "De dolfijnen: ze zijn een renaissanceverwijzing naar liefde en verbondenheid.",
+            "Het familiewapen: boven de ingang staat het wapen van de familie Maldonado.",
+            "De vijf lelies: op het familiewapen zijn vijf fleurs-de-lis te herkennen.",
+            "De leeuwen: aan weerszijden van het wapenschild bevinden zich gebeeldhouwde leeuwen.",
+            "De helm en scepter: boven het wapen zijn deze adellijke attributen aangebracht.",
+            "De tekstband: bij het wapen is de religieuze tekst Ave Maria aangebracht.",
+            "De combinatie van dolfijnen, leeuwen, familiewapens en decoratieve omlijstingen maakt de ingang tot een van de meest gedetailleerde onderdelen van het gebouw."
+          ]
+        },
+        {
+          "heading": "3. De vensters – allemaal verschillend",
+          "paragraphs": [
+            "Op de eerste verdieping bevinden zich vier bijzondere vensters. Ze zijn niet allemaal op dezelfde manier uitgevoerd.",
+            "Twee tweedelige vensters: deze zijn door een smalle verticale marmeren zuil in twee openingen verdeeld.",
+            "Twee kruisvensters: deze hebben een stenen verdeling die zowel horizontaal als verticaal loopt.",
+            "De vensterbogen: boven de vensters zijn gebogen stenen omlijstingen aangebracht met een combinatie van rechte en gebogen lijnen.",
+            "De vensterbanken: deze zijn rijk versierd met familiewapens en gebeeldhouwde ornamenten.",
+            "De omlijstingen: sommige hebben duidelijk laatgotische vormen, terwijl andere al renaissancekenmerken vertonen.",
+            "Het smeedwerk wordt toegeschreven aan Fray Francisco de Salamanca en behoort tot de bijzondere voorbeelden van laatgotisch Spaans ijzerwerk.",
+            "Kijk vooral naar de verschillen tussen de vier vensters. Ze vormen geen uniforme rij standaardramen, maar vier afzonderlijk vormgegeven onderdelen."
+          ]
+        },
+        {
+          "heading": "4. De binnenplaats – patio interior",
+          "paragraphs": [
+            "De binnenplaats is een van de interessantste onderdelen van het paleis. Je kunt deze tegenwoordig bezoeken omdat het gebouw een openbare bibliotheek huisvest. De patio bestaat uit twee verdiepingen met galerijen rondom een open binnenruimte."
+          ]
+        },
+        {
+          "heading": "Begane grond",
+          "paragraphs": [
+            "De galerij wordt gedragen door stevige stenen pijlers.",
+            "Boven de pijlers bevinden zich bogen met een combinatie van rechte en gebogen lijnen.",
+            "In de driehoekige ruimtes tussen de bogen zijn familiewapens aangebracht.",
+            "Sommige wapens worden gedragen door gebeeldhouwde leeuwenkoppen."
+          ]
+        },
+        {
+          "heading": "Bovenverdieping",
+          "paragraphs": [
+            "Hier staan slanke marmeren zuilen.",
+            "De zuilen dragen opvallende bogen met gebroken, gebogen vormen.",
+            "De borstweringen zijn versierd met vlechtwerkachtige patronen.",
+            "Andere versieringen doen denken aan een honingraat.",
+            "Je ziet opnieuw familiewapens van verschillende adellijke families.",
+            "Boven op de galerij bevindt zich een stenen sierrand met lelies en waterspuwers in de vorm van fantasiedieren."
+          ]
+        },
+        {
+          "heading": "5. De trap – honden, leeuwen en familiewapens",
+          "paragraphs": [
+            "De monumentale trap heeft drie opeenvolgende trappenpartijen. De versiering verwijst naar de twee families die door het huwelijk van Arias Maldonado en Juana Pimentel met elkaar verbonden werden.",
+            "Eerste trapgedeelte: een gebeeldhouwde hond draagt het familiewapen van de Pimentels.",
+            "Tweede trapgedeelte: een leeuw draagt het familiewapen van de Maldonado’s.",
+            "Derde trapgedeelte: hier wordt de vereniging van beide families weergegeven.",
+            "Boven de trap bevindt zich een bijzonder plafond."
+          ]
+        },
+        {
+          "heading": "6. Het plafond – houten renaissance-casetten",
+          "paragraphs": [
+            "Het plafond boven de trap bestaat uit afzonderlijke verdiepte vakken, zogenaamde casetones.",
+            "De vakken hebben geometrische vormen.",
+            "De oorspronkelijke beschildering bevat wit, blauw en goud.",
+            "De afzonderlijke vakken vormen samen een regelmatig patroon.",
+            "De kleuraccenten contrasteren met het goudgele natuursteen van de muren.",
+            "Dit plafond is een van de onderdelen die je niet mag overslaan wanneer je binnen bent."
+          ]
+        },
+        {
+          "heading": "7. De hoektoren en de verdwenen tweede toren",
+          "paragraphs": [
+            "Oorspronkelijk had het paleis twee torens die de gevel aan de Rúa-zijde flankeerden.",
+            "Eén hoektoren is nog gedeeltelijk aanwezig.",
+            "De torens waren vroeger aanzienlijk hoger.",
+            "Door scheuren en verzakkingen werden ze in 1772 aangepakt.",
+            "Van de bewaarde hoektoren werd het bovenste gedeelte met 23 steenlagen verlaagd.",
+            "De andere toren werd vrijwel geheel afgebroken.",
+            "Dit verklaart waarom het gebouw tegenwoordig een asymmetrisch silhouet heeft."
+          ]
+        },
+        {
+          "heading": "8. Praktische bezoekinformatie",
+          "paragraphs": [
+            "Casa de las Conchas",
+            "Adres: C. de la Compañía 2, Salamanca.",
+            "Functie: openbare bibliotheek en cultureel centrum.",
+            "Toegang: de bibliotheek is doorgaans gratis toegankelijk; sommige ruimten zijn niet vrij toegankelijk.",
+            "Tijd voor bezoek: ongeveer 20–30 minuten, afhankelijk van welke ruimten geopend zijn.",
+            "Een leuk detail: volgens een bekende plaatselijke legende zou achter een van de schelpen een gouden munt of schat verborgen zitten. Er is nooit overtuigend bewijs voor gevonden.",
+            "Meer informatie: de officiële toeristische beschrijving van Casa de las Conchas is te vinden via de toeristische dienst van Salamanca."
+          ]
+        }
+      ],
+      "contentParagraphs": [
+        "Laatgotisch stadspaleis met honderden schelpen op de gevel. Interessant voor gevelstructuur, ramen, wapenschilden en smeedijzeren details.",
+        "De Casa de las Conchas (Huis van de Schelpen) is een stadspaleis uit het einde van de 15e eeuw. De bouw begon rond 1493 in opdracht van Rodrigo Maldonado de Talavera. Zijn zoon Arias Maldonado voltooide het gebouw, vermoedelijk rond 1517.",
+        "Het gebouw is tegenwoordig een openbare bibliotheek. De voorgevel is vooral bekend vanwege de ruim 300 gebeeldhouwde Sint-Jakobsschelpen. Maar er zijn veel meer concrete details te ontdekken.",
+        "Het meest opvallende onderdeel is de gevel van goudgele Villamayor-zandsteen.",
+        "Waar moet je precies naar kijken?",
+        "De schelpen: ongeveer 300 stenen schelpen zijn op de gevel bevestigd. Ze zijn niet willekeurig verdeeld, maar liggen in diagonale rijen, waardoor een ruitvormig patroon ontstaat.",
+        "De vorm: iedere schelp heeft een bolle buitenkant met duidelijk zichtbare ribben die vanuit één punt naar de buitenrand lopen.",
+        "De plaatsing: de schelpen steken iets uit de gevel. Daardoor ontstaan kleine schaduwen die bij laagstaande zon goed zichtbaar zijn.",
+        "De familiewapens: tussen de schelpen en rondom de vensters zijn verschillende stenen wapenschilden aangebracht.",
+        "De bovenste gevel: let op de relatief sobere bovenrand. De oorspronkelijke torens zijn in de loop der tijd grotendeels verdwenen of verlaagd.",
+        "De schelpen verwijzen naar de familie Pimentel, waartoe Juana Pimentel behoorde, de echtgenote van Arias Maldonado. De schelp was een belangrijk onderdeel van hun familiewapen.",
+        "De hoofdingang bevindt zich niet precies in het midden van de gevel. De stenen omlijsting bevat verschillende afzonderlijke beeldhouwwerken.",
+        "De latei boven de deur: deze horizontale stenen balk is versierd met twee gebeeldhouwde dolfijnen.",
+        "De dolfijnen: ze zijn een renaissanceverwijzing naar liefde en verbondenheid.",
+        "Het familiewapen: boven de ingang staat het wapen van de familie Maldonado.",
+        "De vijf lelies: op het familiewapen zijn vijf fleurs-de-lis te herkennen.",
+        "De leeuwen: aan weerszijden van het wapenschild bevinden zich gebeeldhouwde leeuwen.",
+        "De helm en scepter: boven het wapen zijn deze adellijke attributen aangebracht.",
+        "De tekstband: bij het wapen is de religieuze tekst Ave Maria aangebracht.",
+        "De combinatie van dolfijnen, leeuwen, familiewapens en decoratieve omlijstingen maakt de ingang tot een van de meest gedetailleerde onderdelen van het gebouw.",
+        "Op de eerste verdieping bevinden zich vier bijzondere vensters. Ze zijn niet allemaal op dezelfde manier uitgevoerd.",
+        "Twee tweedelige vensters: deze zijn door een smalle verticale marmeren zuil in twee openingen verdeeld.",
+        "Twee kruisvensters: deze hebben een stenen verdeling die zowel horizontaal als verticaal loopt.",
+        "De vensterbogen: boven de vensters zijn gebogen stenen omlijstingen aangebracht met een combinatie van rechte en gebogen lijnen.",
+        "De vensterbanken: deze zijn rijk versierd met familiewapens en gebeeldhouwde ornamenten.",
+        "De omlijstingen: sommige hebben duidelijk laatgotische vormen, terwijl andere al renaissancekenmerken vertonen.",
+        "Het smeedwerk wordt toegeschreven aan Fray Francisco de Salamanca en behoort tot de bijzondere voorbeelden van laatgotisch Spaans ijzerwerk.",
+        "Kijk vooral naar de verschillen tussen de vier vensters. Ze vormen geen uniforme rij standaardramen, maar vier afzonderlijk vormgegeven onderdelen.",
+        "De binnenplaats is een van de interessantste onderdelen van het paleis. Je kunt deze tegenwoordig bezoeken omdat het gebouw een openbare bibliotheek huisvest. De patio bestaat uit twee verdiepingen met galerijen rondom een open binnenruimte.",
+        "De galerij wordt gedragen door stevige stenen pijlers.",
+        "Boven de pijlers bevinden zich bogen met een combinatie van rechte en gebogen lijnen.",
+        "In de driehoekige ruimtes tussen de bogen zijn familiewapens aangebracht.",
+        "Sommige wapens worden gedragen door gebeeldhouwde leeuwenkoppen.",
+        "Hier staan slanke marmeren zuilen.",
+        "De zuilen dragen opvallende bogen met gebroken, gebogen vormen.",
+        "De borstweringen zijn versierd met vlechtwerkachtige patronen.",
+        "Andere versieringen doen denken aan een honingraat.",
+        "Je ziet opnieuw familiewapens van verschillende adellijke families.",
+        "Boven op de galerij bevindt zich een stenen sierrand met lelies en waterspuwers in de vorm van fantasiedieren.",
+        "De monumentale trap heeft drie opeenvolgende trappenpartijen. De versiering verwijst naar de twee families die door het huwelijk van Arias Maldonado en Juana Pimentel met elkaar verbonden werden.",
+        "Eerste trapgedeelte: een gebeeldhouwde hond draagt het familiewapen van de Pimentels.",
+        "Tweede trapgedeelte: een leeuw draagt het familiewapen van de Maldonado’s.",
+        "Derde trapgedeelte: hier wordt de vereniging van beide families weergegeven.",
+        "Boven de trap bevindt zich een bijzonder plafond.",
+        "Het plafond boven de trap bestaat uit afzonderlijke verdiepte vakken, zogenaamde casetones.",
+        "De vakken hebben geometrische vormen.",
+        "De oorspronkelijke beschildering bevat wit, blauw en goud.",
+        "De afzonderlijke vakken vormen samen een regelmatig patroon.",
+        "De kleuraccenten contrasteren met het goudgele natuursteen van de muren.",
+        "Dit plafond is een van de onderdelen die je niet mag overslaan wanneer je binnen bent.",
+        "Oorspronkelijk had het paleis twee torens die de gevel aan de Rúa-zijde flankeerden.",
+        "Eén hoektoren is nog gedeeltelijk aanwezig.",
+        "De torens waren vroeger aanzienlijk hoger.",
+        "Door scheuren en verzakkingen werden ze in 1772 aangepakt.",
+        "Van de bewaarde hoektoren werd het bovenste gedeelte met 23 steenlagen verlaagd.",
+        "De andere toren werd vrijwel geheel afgebroken.",
+        "Dit verklaart waarom het gebouw tegenwoordig een asymmetrisch silhouet heeft.",
+        "Casa de las Conchas",
+        "Adres: C. de la Compañía 2, Salamanca.",
+        "Functie: openbare bibliotheek en cultureel centrum.",
+        "Toegang: de bibliotheek is doorgaans gratis toegankelijk; sommige ruimten zijn niet vrij toegankelijk.",
+        "Tijd voor bezoek: ongeveer 20–30 minuten, afhankelijk van welke ruimten geopend zijn.",
+        "Een leuk detail: volgens een bekende plaatselijke legende zou achter een van de schelpen een gouden munt of schat verborgen zitten. Er is nooit overtuigend bewijs voor gevonden.",
+        "Meer informatie: de officiële toeristische beschrijving van Casa de las Conchas is te vinden via de toeristische dienst van Salamanca."
+      ],
+      "description": "Laatgotisch stadspaleis met honderden schelpen op de gevel. Interessant voor gevelstructuur, ramen, wapenschilden en smeedijzeren details.",
+      "contentSource": "json"
+    },
+    {
+      "id": "salamanca-03-palacio-de-monterrey",
+      "name": "Palacio de Monterrey",
+      "type": "locaties",
+      "address": "Plaza de Monterrey 2, 37002 Salamanca, Spanje",
+      "lat": 40.965159,
+      "lon": -5.666634,
+      "latitude": 40.965159,
+      "longitude": -5.666634,
+      "gps_status": "coördinaten gecontroleerd via openbare kaart-/toeristische bronnen",
+      "contentSections": [
+        {
+          "heading": "Beschrijving",
+          "paragraphs": [
+            "Renaissancepaleis met karakteristieke torens, galerijen en rijk versierde gevels. Fotografeer zowel het totaalbeeld als de ornamenten.",
+            "Het Palacio de Monterrey is een 16e-eeuws stadspaleis en een van de belangrijkste voorbeelden van de Spaanse renaissancestijl Plateresco. De bouw begon in 1539 in opdracht van Alonso de Zúñiga y Acevedo, de derde graaf van Monterrey. De architecten waren Rodrigo Gil de Hontañón en Fray Martín de Santiago.",
+            "Wat je tegenwoordig ziet, is slechts een gedeelte van het oorspronkelijke ontwerp. Het paleis zou oorspronkelijk een enorm vierkant gebouw worden, met vier gevels, een grote binnenplaats en torens op de hoeken. Door de hoge bouwkosten is het plan nooit volledig uitgevoerd.",
+            "Sinds 1711 behoort het paleis tot het bezit van het Huis Alba, een van de invloedrijkste adellijke families van Spanje. In 2018 werd het paleis opengesteld voor bezoekers. NB we gaan dit niet binnen bezoeken"
+          ]
+        },
+        {
+          "heading": "1. De voorgevel – drie bouwlagen en twee torens",
+          "paragraphs": [
+            "De gevel heeft een opvallend horizontale opbouw en bestaat uit drie duidelijk herkenbare bouwlagen. Daaronder bevinden zich nog kelders en voormalige dienst- en stalruimten."
+          ]
+        },
+        {
+          "heading": "Begane grond",
+          "paragraphs": [
+            "De muren zijn grotendeels opgebouwd uit onregelmatig natuursteenmetselwerk.",
+            "Op de hoeken en rond de vensters is zorgvuldig gehouwen zandsteen gebruikt.",
+            "De ramen zijn relatief klein en sober uitgevoerd.",
+            "De zware muren geven dit gedeelte een bijna middeleeuws karakter."
+          ]
+        },
+        {
+          "heading": "Eerste verdieping",
+          "paragraphs": [
+            "Dit was de belangrijkste woonverdieping van het paleis.",
+            "Oorspronkelijk waren de balkons rijker versierd dan tegenwoordig.",
+            "Bij verbouwingen aan het einde van de 18e en het begin van de 19e eeuw zijn verschillende stenen bekroningen en versieringen verwijderd.",
+            "Aan de oostzijde zijn nog enkele oudere, rijker gedecoreerde vensters en balkons te zien."
+          ]
+        },
+        {
+          "heading": "Bovenste verdieping",
+          "paragraphs": [
+            "Dit is het meest opvallende gedeelte van de gevel.",
+            "Hier loopt een lange open galerij met 26 openingen.",
+            "De openingen zijn verdeeld over een reeks bogen.",
+            "De bogen worden omlijst door halfronde, verticaal gegroefde zuilen.",
+            "Onder de zuilen bevinden zich gebeeldhouwde consoles met menselijke maskers (mascarones).",
+            "De bovenste verdieping is veel rijker versierd dan de twee onderste verdiepingen."
+          ]
+        },
+        {
+          "heading": "2. De open galerij – 26 bogen en gebeeldhouwde maskers",
+          "paragraphs": [
+            "De bovenste galerij is een van de meest herkenbare onderdelen van het paleis.",
+            "De 26 openingen vormen samen een doorlopende galerij over de bovenste verdieping.",
+            "De halfronde zuilen hebben verticale groeven, waardoor ze een geribbeld uiterlijk krijgen.",
+            "Onder de zuilen bevinden zich stenen consoles met menselijke gezichten: mascarones.",
+            "De openingen hebben halfronde vormen en zijn regelmatig naast elkaar geplaatst.",
+            "Onder de openingen loopt een horizontale stenen borstwering.",
+            "Ter hoogte van de twee torens wordt de galerij onderbroken.",
+            "In de 20e eeuw is de bovenste galerij gedeeltelijk aangepast en afgesloten. Daardoor is de oorspronkelijke openheid van het ontwerp niet overal meer aanwezig."
+          ]
+        },
+        {
+          "heading": "3. De stenen kroonlijst – een opengewerkte stenen kant",
+          "paragraphs": [
+            "Boven de galerij loopt een bijzonder gedecoreerde stenen rand, de zogenaamde crestería. Dit is een van de meest opvallende onderdelen van het gebouw.",
+            "Een opengewerkte stenen rand met kleine openingen tussen de versieringen.",
+            "Vlamvormige stenen ornamenten langs de kroonlijst.",
+            "Naakte menselijke figuren waarvan armen of benen overgaan in planten en ranken.",
+            "Griffioenen: fantasiedieren met kenmerken van een leeuw en een adelaar.",
+            "Plantaardige versieringen die als ranken en bladeren door de stenen decoratie lopen.",
+            "Kleine stenen elementen die samen een soort kantwerk vormen.",
+            "De figuren zijn driedimensionaal uitgehouwen en steken boven de dakrand uit. Je ziet daardoor tegen de lucht een grillig patroon van mensen, dieren en planten. Een deel van de huidige stenen versiering is bij de restauratie in de jaren vijftig van de 20e eeuw aangepast of vernieuwd."
+          ]
+        },
+        {
+          "heading": "4. De twee torens – familiewapens en fantastische dieren",
+          "paragraphs": [
+            "De twee torens zijn belangrijke herkenningspunten van het paleis. Vooral de ramen en hoeken van de torens zijn rijk versierd.",
+            "Grote wapenschilden: op de hoeken zijn grote stenen familiewapens aangebracht. Ze staan schuin ten opzichte van de gevel, zodat ze vanaf verschillende kanten zichtbaar zijn.",
+            "Leeuwen: sommige wapenschilden worden geflankeerd of gedragen door gebeeldhouwde leeuwen.",
+            "Griffioenen: ook deze fabeldieren zijn als schilddragers gebruikt.",
+            "Familienamen: de wapens verwijzen naar de familiegeschiedenis van de graaf van Monterrey.",
+            "Vensteromlijstingen: de ramen van de torens hebben rijkere stenen omlijstingen dan de ramen op de onderste verdiepingen.",
+            "Medaillons: ronde gebeeldhouwde portretten en ornamenten zijn verwerkt in de decoratieve delen.",
+            "De wapens verwijzen onder andere naar de families Acebedo, Fonseca, Ulloa, Biedna, Zúñiga, Maldonado, Sotomayor en Castro. Daarmee is de gevel als het ware een stenen stamboom van de adellijke familie."
+          ]
+        },
+        {
+          "heading": "5. Geschiedenis – waarom is het paleis zo bijzonder?",
+          "paragraphs": [
+            "1539: de bouw begint in opdracht van de derde graaf van Monterrey.",
+            "Oorspronkelijk ontwerp: een enorm vierkant paleis met vier gevels, een binnenplaats en vier hoektorens.",
+            "Onvoltooid: door de hoge kosten werd slechts een gedeelte van het oorspronkelijke ontwerp gerealiseerd.",
+            "1711: het paleis komt in handen van het Huis Alba door een huwelijk tussen de families.",
+            "1929: het gebouw wordt uitgeroepen tot nationaal monument.",
+            "20e eeuw: verschillende verbouwingen maken het paleis geschikt als woonverblijf voor de hertogelijke familie.",
+            "2018: het paleis wordt opengesteld voor publiek.",
+            "Het paleis heeft ook een eigen architectuurstijl beïnvloed: de zogenaamde Neoplateresque stijl. Vooral aan het einde van de 19e en het begin van de 20e eeuw werden gebouwen in Spanje en Latijns-Amerika ontworpen met verwijzingen naar de decoratieve gevels van dit paleis."
+          ]
+        },
+        {
+          "heading": "6. Praktische bezoekinformatie",
+          "paragraphs": [
+            "Palacio de Monterrey",
+            "Adres: Plaza de Monterrey 2, Salamanca, Spanje.",
+            "Geschatte bezoektijd: circa 1 uur.",
+            "Het paleis is toegankelijk voor individuele bezoekers en rondleidingen."
+          ]
+        }
+      ],
+      "contentParagraphs": [
+        "Renaissancepaleis met karakteristieke torens, galerijen en rijk versierde gevels. Fotografeer zowel het totaalbeeld als de ornamenten.",
+        "Het Palacio de Monterrey is een 16e-eeuws stadspaleis en een van de belangrijkste voorbeelden van de Spaanse renaissancestijl Plateresco. De bouw begon in 1539 in opdracht van Alonso de Zúñiga y Acevedo, de derde graaf van Monterrey. De architecten waren Rodrigo Gil de Hontañón en Fray Martín de Santiago.",
+        "Wat je tegenwoordig ziet, is slechts een gedeelte van het oorspronkelijke ontwerp. Het paleis zou oorspronkelijk een enorm vierkant gebouw worden, met vier gevels, een grote binnenplaats en torens op de hoeken. Door de hoge bouwkosten is het plan nooit volledig uitgevoerd.",
+        "Sinds 1711 behoort het paleis tot het bezit van het Huis Alba, een van de invloedrijkste adellijke families van Spanje. In 2018 werd het paleis opengesteld voor bezoekers. NB we gaan dit niet binnen bezoeken",
+        "De gevel heeft een opvallend horizontale opbouw en bestaat uit drie duidelijk herkenbare bouwlagen. Daaronder bevinden zich nog kelders en voormalige dienst- en stalruimten.",
+        "De muren zijn grotendeels opgebouwd uit onregelmatig natuursteenmetselwerk.",
+        "Op de hoeken en rond de vensters is zorgvuldig gehouwen zandsteen gebruikt.",
+        "De ramen zijn relatief klein en sober uitgevoerd.",
+        "De zware muren geven dit gedeelte een bijna middeleeuws karakter.",
+        "Dit was de belangrijkste woonverdieping van het paleis.",
+        "Oorspronkelijk waren de balkons rijker versierd dan tegenwoordig.",
+        "Bij verbouwingen aan het einde van de 18e en het begin van de 19e eeuw zijn verschillende stenen bekroningen en versieringen verwijderd.",
+        "Aan de oostzijde zijn nog enkele oudere, rijker gedecoreerde vensters en balkons te zien.",
+        "Dit is het meest opvallende gedeelte van de gevel.",
+        "Hier loopt een lange open galerij met 26 openingen.",
+        "De openingen zijn verdeeld over een reeks bogen.",
+        "De bogen worden omlijst door halfronde, verticaal gegroefde zuilen.",
+        "Onder de zuilen bevinden zich gebeeldhouwde consoles met menselijke maskers (mascarones).",
+        "De bovenste verdieping is veel rijker versierd dan de twee onderste verdiepingen.",
+        "De bovenste galerij is een van de meest herkenbare onderdelen van het paleis.",
+        "De 26 openingen vormen samen een doorlopende galerij over de bovenste verdieping.",
+        "De halfronde zuilen hebben verticale groeven, waardoor ze een geribbeld uiterlijk krijgen.",
+        "Onder de zuilen bevinden zich stenen consoles met menselijke gezichten: mascarones.",
+        "De openingen hebben halfronde vormen en zijn regelmatig naast elkaar geplaatst.",
+        "Onder de openingen loopt een horizontale stenen borstwering.",
+        "Ter hoogte van de twee torens wordt de galerij onderbroken.",
+        "In de 20e eeuw is de bovenste galerij gedeeltelijk aangepast en afgesloten. Daardoor is de oorspronkelijke openheid van het ontwerp niet overal meer aanwezig.",
+        "Boven de galerij loopt een bijzonder gedecoreerde stenen rand, de zogenaamde crestería. Dit is een van de meest opvallende onderdelen van het gebouw.",
+        "Een opengewerkte stenen rand met kleine openingen tussen de versieringen.",
+        "Vlamvormige stenen ornamenten langs de kroonlijst.",
+        "Naakte menselijke figuren waarvan armen of benen overgaan in planten en ranken.",
+        "Griffioenen: fantasiedieren met kenmerken van een leeuw en een adelaar.",
+        "Plantaardige versieringen die als ranken en bladeren door de stenen decoratie lopen.",
+        "Kleine stenen elementen die samen een soort kantwerk vormen.",
+        "De figuren zijn driedimensionaal uitgehouwen en steken boven de dakrand uit. Je ziet daardoor tegen de lucht een grillig patroon van mensen, dieren en planten. Een deel van de huidige stenen versiering is bij de restauratie in de jaren vijftig van de 20e eeuw aangepast of vernieuwd.",
+        "De twee torens zijn belangrijke herkenningspunten van het paleis. Vooral de ramen en hoeken van de torens zijn rijk versierd.",
+        "Grote wapenschilden: op de hoeken zijn grote stenen familiewapens aangebracht. Ze staan schuin ten opzichte van de gevel, zodat ze vanaf verschillende kanten zichtbaar zijn.",
+        "Leeuwen: sommige wapenschilden worden geflankeerd of gedragen door gebeeldhouwde leeuwen.",
+        "Griffioenen: ook deze fabeldieren zijn als schilddragers gebruikt.",
+        "Familienamen: de wapens verwijzen naar de familiegeschiedenis van de graaf van Monterrey.",
+        "Vensteromlijstingen: de ramen van de torens hebben rijkere stenen omlijstingen dan de ramen op de onderste verdiepingen.",
+        "Medaillons: ronde gebeeldhouwde portretten en ornamenten zijn verwerkt in de decoratieve delen.",
+        "De wapens verwijzen onder andere naar de families Acebedo, Fonseca, Ulloa, Biedna, Zúñiga, Maldonado, Sotomayor en Castro. Daarmee is de gevel als het ware een stenen stamboom van de adellijke familie.",
+        "1539: de bouw begint in opdracht van de derde graaf van Monterrey.",
+        "Oorspronkelijk ontwerp: een enorm vierkant paleis met vier gevels, een binnenplaats en vier hoektorens.",
+        "Onvoltooid: door de hoge kosten werd slechts een gedeelte van het oorspronkelijke ontwerp gerealiseerd.",
+        "1711: het paleis komt in handen van het Huis Alba door een huwelijk tussen de families.",
+        "1929: het gebouw wordt uitgeroepen tot nationaal monument.",
+        "20e eeuw: verschillende verbouwingen maken het paleis geschikt als woonverblijf voor de hertogelijke familie.",
+        "2018: het paleis wordt opengesteld voor publiek.",
+        "Het paleis heeft ook een eigen architectuurstijl beïnvloed: de zogenaamde Neoplateresque stijl. Vooral aan het einde van de 19e en het begin van de 20e eeuw werden gebouwen in Spanje en Latijns-Amerika ontworpen met verwijzingen naar de decoratieve gevels van dit paleis.",
+        "Palacio de Monterrey",
+        "Adres: Plaza de Monterrey 2, Salamanca, Spanje.",
+        "Geschatte bezoektijd: circa 1 uur.",
+        "Het paleis is toegankelijk voor individuele bezoekers en rondleidingen."
+      ],
+      "description": "Renaissancepaleis met karakteristieke torens, galerijen en rijk versierde gevels. Fotografeer zowel het totaalbeeld als de ornamenten.",
+      "contentSource": "json"
+    }
+  ]
+}
