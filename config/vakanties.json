@@ -28,6 +28,18 @@
       "naam": "Evenementen 2027",
      "type": "vast"
      },
+     {
+      "id": "Extremadura-2027",
+      "naam": "Extremadura-2027",
+     "type": "vast"
+       "onderdelen": [
+        {
+          "id": "Salamanca",
+          "naam": "Salamanca",
+          "path": "Salamanca"
+        }
+      ]
+     },
     {
       "id": "praag",
       "naam": "Praag 2026",
