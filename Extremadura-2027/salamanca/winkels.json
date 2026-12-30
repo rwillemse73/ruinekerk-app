@@ -1,0 +1,229 @@
+{
+  "formatVersion": "1.0",
+  "sourceFile": "Salamanca_bijzondere_winkels_en_galerieen",
+  "createdAt": "2026-12-30",
+  "generatedAt": "2026-12-30T09:00:00+01:00",
+  "description": "Bijzondere winkels, antiquariaten, ambachtelijke ateliers, boekhandels en kunstplekken in Salamanca. De gebruiker heeft de tien navigatieadressen bevestigd. GPS-coördinaten zijn nog niet allemaal onafhankelijk op huisnummer geverifieerd en blijven daarom gemarkeerd als geschat. Letras Corsarias verhuist naar verwachting eind februari 2027 naar Correhuela 4.",
+  "locations": [
+    {
+      "id": "galeria-luis-mendez-artesanos",
+      "name": "Galería Luis Méndez Artesanos",
+      "area": "Historisch centrum – Calle Meléndez",
+      "type": "winkels",
+      "address": "Calle Meléndez 8, Bajo 2, 37002 Salamanca, Spanje",
+      "openingHours": "ma–za 10:30–14:00 en 17:00–20:30; controleer vooraf",
+      "lat": 40.96282,
+      "lon": -5.66578,
+      "gpsStatus": "geschat",
+      "website": "https://www.luismendez.net/galeria/",
+      "content": "galeria-luis-mendez-artesanos.html",
+      "contentParagraphs": [
+        "Atelier en galerie voor traditionele filigraansieraden en de Charro-cultuur. De galerie toont eigen filigraanwerk en werk van andere nationale en internationale kunstenaars en ambachtslieden.",
+        "Er worden demonstraties aangeboden van het maken van de Botón Charro. Zo'n demonstratie duurt ongeveer 45 minuten; informeer vooraf of reserveren nodig is.",
+        "Waarom bezoeken: een authentiek adres voor traditioneel vakmanschap, sieraden en een kijkje in een lokaal ambacht. De familiegeschiedenis van het atelier gaat terug tot 1928.",
+        "Website – galerie: https://www.luismendez.net/galeria/",
+        "Contact en adres: https://www.luismendez.net/contacto/",
+        "Controle: de officiële galerie- en contactpagina's zijn actief en vermelden Calle Meléndez 8."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "galeria-34",
+      "name": "Galería 34",
+      "area": "Historisch centrum – Calle Padilleros",
+      "type": "winkels",
+      "address": "Calle Padilleros 22, 37002 Salamanca, Spanje",
+      "openingHours": "ma–vr 10:00–13:30 en 17:00–20:00; za 10:00–13:30; controleer vooraf",
+      "lat": 40.96338,
+      "lon": -5.66891,
+      "gpsStatus": "geschat",
+      "website": "https://galeria34.es/",
+      "content": "galeria-34.html",
+      "contentParagraphs": [
+        "Antiquariaat en galerie met antieke meubels, spiegels, lampen, keramiek en porselein, kunst, zilver en klokken. De zaak heeft een fysieke winkel in Salamanca en verkoopt daarnaast via de eigen website.",
+        "Waarom bezoeken: een interessant adres voor liefhebbers van oude voorwerpen, interieurgeschiedenis, kunst en verzamelobjecten. De collectie wisselt omdat veel stukken uniek zijn.",
+        "Website en collectie: https://galeria34.es/",
+        "Contact, adres en openingstijden: https://galeria34.es/contacto/",
+        "Controle: de eigen website vermeldt de fysieke winkel, het adres, contactgegevens en openingstijden."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "tiendas-eme",
+      "name": "Tiendas EME",
+      "area": "Historisch centrum – Correhuela en Gran Vía",
+      "type": "winkels",
+      "address": "Calle Correhuela 17, Salamanca, Spanje",
+      "openingHours": "Correhuela 17: ma–vr 10:30–14:00 en 17:30–20:30; za 10:30–14:00; controleer beide filialen",
+      "lat": 40.96555,
+      "lon": -5.66348,
+      "gpsStatus": "geschat",
+      "website": "https://tiendaseme.com/TIENDA-FISICA",
+      "content": "tiendas-eme.html",
+      "contentParagraphs": [
+        "Grote winkel voor antiek, verzamelobjecten en bijzondere vondsten. De eigen winkelpagina vermeldt twee fysieke vestigingen in Salamanca: Calle Correhuela 17 en Gran Vía 30. Het navigatieadres en de pin in dit bestand zijn voor de vestiging aan Calle Correhuela 17. Samen bieden de winkels meer dan 300 m² winkelruimte.",
+        "Het assortiment omvat onder meer decoratieve objecten, vintage vondsten, meubels, sieraden, boeken, keramiek, porselein en verzamelstukken.",
+        "Waarom bezoeken: leuk om rustig rond te snuffelen. Verwacht een gevarieerde verzameling objecten; juist het zoeken naar een onverwachte vondst maakt het bezoek interessant.",
+        "Fysieke winkels en adressen: https://tiendaseme.com/TIENDA-FISICA",
+        "Controle: de eigen website vermeldt beide fysieke winkels. De pin staat bij de vestiging aan Calle Correhuela 17."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "antiguedades-herencias",
+      "name": "Antigüedades Herencias",
+      "area": "Historisch centrum – Cuesta del Carmen",
+      "type": "winkels",
+      "address": "Cuesta del Carmen 19, 37002 Salamanca, Spanje",
+      "openingHours": "ma–vr circa 11:00–13:15 en 17:00–19:00; za circa 11:00–13:15; controleer vooraf",
+      "lat": 40.9657,
+      "lon": -5.66495,
+      "gpsStatus": "geschat",
+      "website": "https://lujoyantiguedades.com/es/",
+      "content": "antiguedades-herencias.html",
+      "contentParagraphs": [
+        "Antiquariaat met kunst, verzamelobjecten, luxe horloges, sieraden en zilver. Het bedrijf biedt ook taxatie en aankoop van oude objecten en nalatenschappen.",
+        "Waarom bezoeken: interessant voor oude Spaanse objecten, sieraden, horloges en verzamelstukken. De winkel heeft een breed en wisselend aanbod.",
+        "Officiële website: https://lujoyantiguedades.com/es/",
+        "Controle: actuele eigen website met adres en contactgegevens; de fysieke winkel wordt ook in actuele bedrijfsvermeldingen genoemd. Openingstijden kunnen per bron verschillen."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "senorita-naif-concept-store",
+      "name": "Señorita Naif Concept Store",
+      "area": "Plaza Mayor en omgeving",
+      "type": "winkels",
+      "address": "Plaza del Poeta Iglesias 14, 37001 Salamanca, Spanje",
+      "openingHours": "ma–vr 10:30–14:00 en 17:00–20:30; za 11:00–14:30; controleer vooraf",
+      "lat": 40.96375,
+      "lon": -5.66458,
+      "gpsStatus": "geschat",
+      "website": "https://www.srtanaif.com/",
+      "content": "senorita-naif-concept-store.html",
+      "contentParagraphs": [
+        "Conceptstore met kleding, accessoires, cadeaus en papierwaren van onafhankelijke merken en ontwerpers. De winkel ligt vlak bij de Plaza Mayor.",
+        "Waarom bezoeken: een eigenzinnige winkel voor designcadeaus, bijzondere accessoires en producten die je niet in iedere souvenirwinkel vindt.",
+        "Winkelinformatie, adres en openingstijden: https://www.srtanaif.com/content/12-tienda-salamanca",
+        "Webshop: https://www.srtanaif.com/",
+        "Controle: de eigen website vermeldt de fysieke winkel, het adres, telefoonnummer en openingstijden."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "amarga-vintage",
+      "name": "Amarga Vintage",
+      "area": "Historisch centrum – Calle Meléndez",
+      "type": "winkels",
+      "address": "Calle Meléndez 5, 37002 Salamanca, Spanje",
+      "openingHours": "ma–vr circa 11:00–14:00 en 17:00–21:00; za en zo beperkte uren; controleer vooraf",
+      "lat": 40.96296,
+      "lon": -5.66584,
+      "gpsStatus": "geschat",
+      "website": "https://amargavintageshop.com/",
+      "content": "amarga-vintage.html",
+      "contentParagraphs": [
+        "Vintagewinkel met kleding, accessoires, decoratie en bijzondere dagelijkse objecten. De onderneming beschrijft zichzelf als een creatief winkelproject dat in 2018 in Salamanca is gestart.",
+        "Waarom bezoeken: leuk voor vintage, design en een creatieve winkelpresentatie. De collectie is bewust geselecteerd en wisselt regelmatig.",
+        "Officiële website en openingstijden: https://amargavintageshop.com/",
+        "Over de winkel: https://amargavintageshop.com/en/pages/sobre-nosotras",
+        "Controle: de actuele website vermeldt de fysieke winkel. Controleer de openingstijden vooraf, omdat gepubliceerde uren per dag en bron kunnen verschillen."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "la-nave-artesana",
+      "name": "La Nave Artesana",
+      "area": "Historisch centrum – Calle de la Compañía",
+      "type": "winkels",
+      "address": "Calle de la Compañía 14, 37002 Salamanca, Spanje",
+      "openingHours": "ma–za circa 11:00–14:00 en 17:30–21:00; controleer vooraf",
+      "lat": 40.96191,
+      "lon": -5.66639,
+      "gpsStatus": "geschat",
+      "website": "https://lanaveartesana.es/",
+      "content": "la-nave-artesana.html",
+      "contentParagraphs": [
+        "Bijzondere combinatie van antiquarische en gebruikte boeken met ambachtelijke sieraden en geschenken. Je vindt er onder meer oude boeken, manuscripten, documenten, foto's en gravures, naast juwelen van lokale makers.",
+        "Waarom bezoeken: een karaktervol adres vlak bij Casa de las Conchas; vooral interessant voor boeken, prenten, oude documenten en handgemaakt werk.",
+        "Officiële website: https://lanaveartesana.es/",
+        "Over het concept: https://lanaveartesana.es/nosotros/",
+        "Controle: de eigen website beschrijft het project en vermeldt het adres; de winkel wordt ook in actuele bedrijfsvermeldingen genoemd."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "da2-domus-artium-2002",
+      "name": "DA2 – Domus Artium 2002",
+      "area": "Avenida de la Aldehuela",
+      "type": "winkels",
+      "address": "Avenida de la Aldehuela 37, 37003 Salamanca, Spanje",
+      "openingHours": "di–vr 12:00–14:00 en 17:00–20:00; za–zo en feestdagen 11:00–15:00 en 17:00–21:00; maandag gesloten; controleer tentoonstellingen",
+      "lat": 40.9653,
+      "lon": -5.65345,
+      "gpsStatus": "geschat",
+      "website": "https://domusartium2002.com/",
+      "content": "da2-domus-artium-2002.html",
+      "contentParagraphs": [
+        "Centrum voor hedendaagse kunst in een voormalig gevangenisgebouw. Het programma omvat onder meer schilderkunst, fotografie, beeldhouwkunst, video en nieuwe media, met tijdelijke tentoonstellingen van gevestigde en opkomende kunstenaars.",
+        "Waarom bezoeken: sterke aanrader voor moderne kunst én vanwege het bijzondere gebouw en zijn vroegere functie. De oude gevangenisstructuur is op verschillende plekken nog herkenbaar.",
+        "Officiële website: https://domusartium2002.com/",
+        "Toeristische informatie en openingstijden: https://www.salamanca.es/en/see/museum/da2-domus-artium-2002",
+        "Controle: actief vermeld op de officiële toeristische website van Salamanca. Dit is een kunstcentrum/museum, geen gewone winkel; opgenomen in deze lijst vanwege de galerie- en kunstfunctie."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "letras-corsarias",
+      "name": "Letras Corsarias",
+      "area": "Historisch centrum – Correhuela",
+      "type": "winkels",
+      "address": "Calle Correhuela 4, 37001 Salamanca, Spanje (nieuwe locatie, gepland vanaf eind februari 2027)",
+      "openingHours": "controleer na de verhuizing de actuele openingstijden",
+      "lat": 40.96515,
+      "lon": -5.66386,
+      "gpsStatus": "geschat",
+      "website": "https://letrascorsarias.com/",
+      "content": "letras-corsarias.html",
+      "contentParagraphs": [
+        "Onafhankelijke boekhandel met een zorgvuldig gekozen assortiment literatuur, essays, poëzie, strips, kinder- en jeugdboeken en cultuurboeken. De winkel organiseert ook lezingen, ontmoetingen en andere literaire activiteiten.",
+        "Waarom bezoeken: een fijne plek om het lokale culturele leven te proeven en rond te kijken tussen boeken. De persoonlijke aanbevelingen en culturele programmering maken de boekhandel bijzonder.",
+        "Let op de verhuizing: op 20 december 2026 is aangekondigd dat Letras Corsarias in februari 2027 de huidige locatie aan Calle Rector Lucena 1 verlaat en verhuist naar Calle Correhuela 4. De pin markeert de aangekondigde nieuwe locatie; controleer voor vertrek of de verhuizing en opening daar inmiddels zijn afgerond.",
+        "Officiële website: https://letrascorsarias.com/",
+        "Nieuws over de verhuizing: https://www.salamancahoy.es/salamanca/ciudad/emblematica-libreria-letras-corsarias-salamanca-nueva-casa-20261218092932-nt.html",
+        "Controle: de boekhandel is actief en de eigen website is actueel; de nieuwe locatie is aangekondigd voor eind februari 2027."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    },
+    {
+      "id": "mundus-libri",
+      "name": "Librería Anticuaria Mundus Libri",
+      "area": "Historisch centrum – Calle de la Compañía",
+      "type": "winkels",
+      "address": "Calle de la Compañía 43, 37002 Salamanca, Spanje",
+      "openingHours": "ma–vr circa 10:30–14:00 en 17:30–20:30; za 10:00–14:00; controleer vooraf",
+      "lat": 40.96042,
+      "lon": -5.66743,
+      "gpsStatus": "geschat",
+      "website": "https://www.munduslibri.com/es/",
+      "content": "libreria-anticuaria-mundus-libri.html",
+      "contentParagraphs": [
+        "Antiquarische boekhandel met oude, zeldzame en verzamelwaardige boeken en bibliografisch erfgoed. Naast boeken vind je er soms prenten, gravures, kaarten en andere historische objecten.",
+        "Waarom bezoeken: voor liefhebbers van oude drukken, geschiedenis, literatuur en bijzondere boeken. De winkel heeft een rustige, historische sfeer en past goed bij de universitaire traditie van Salamanca.",
+        "Officiële website en contactgegevens: https://www.munduslibri.com/es/",
+        "Controle: actuele bedrijfsvermelding met adres en contactgegevens; openingstijden vooraf controleren."
+      ],
+      "datasetCreatedAt": "2026-12-30T09:00:00+01:00",
+      "category": "winkels"
+    }
+  ]
+}
