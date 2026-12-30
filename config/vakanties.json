@@ -37,6 +37,11 @@
           "id": "salamanca",
           "naam": "Salamanca",
           "path": "salamanca"
+        },
+         {
+          "id": "badajoz",
+          "naam": "Badajoz",
+          "path": "badajoz"
         }
       ]
      },
